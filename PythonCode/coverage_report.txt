@@ -1,0 +1,140 @@
+Running pytest with args: ['-p', 'vscode_pytest', '--rootdir=/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode', '--cov=.', '--cov-branch', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/delivery_service_test.py::test_discount_merchandise', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/delivery_service_test.py::test_customer_type', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/delivery_service_test.py::test_option', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/delivery_service_test.py::test_express_delivery_rate', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_validation', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_money_value', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_quantity_rate', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_error', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[50-CustomerType.REGULAR-DISCOUNT10]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[50-CustomerType.REGULAR-VIP15]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[50-CustomerType.VIP-DISCOUNT10]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[50-CustomerType.VIP-VIP15]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[100-CustomerType.REGULAR-DISCOUNT10]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[100-CustomerType.REGULAR-VIP15]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[100-CustomerType.VIP-DISCOUNT10]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[100-CustomerType.VIP-VIP15]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[150-CustomerType.REGULAR-DISCOUNT10]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[150-CustomerType.REGULAR-VIP15]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[150-CustomerType.VIP-DISCOUNT10]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_coupon_discount_validity[150-CustomerType.VIP-VIP15]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_DISCOUNT10_customer_discount', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_VIP_customer_discount', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_VIP_producttotal_discount', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_discount_minimise', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_customer_discount[CustomerType.REGULAR-3-discount0]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_customer_discount[CustomerType.VIP-5-discount1]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/discount_service_test.py::test_customer_discount[CustomerType.PREMIUM-10-discount2]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/models_test.py::test_stock', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/models_test.py::test_customer_assignment', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/models_test.py::test_product_assignment', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/models_test.py::test_delivery_options', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/models_test.py::test_delivery_option_support', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_create_order_invalid', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_delivery[CustomerType.REGULAR-delivery_option0-threshold0-discount0]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_delivery[CustomerType.REGULAR-delivery_option1-threshold1-discount1]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_delivery[CustomerType.VIP-delivery_option2-threshold2-discount2]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_delivery[CustomerType.PREMIUM-delivery_option3-threshold3-discount3]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_coupon[CustomerType.REGULAR-delivery_option0-DISCOUNT10-threshold0-discount0]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_coupon[CustomerType.VIP-delivery_option1-DISCOUNT10-threshold1-discount1]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_coupon[CustomerType.VIP-delivery_option2-VIP15-threshold2-discount2]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path_coupon[CustomerType.PREMIUM-delivery_option3-DISCOUNT10-threshold3-discount3]', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/order_service_test.py::test_prime_path', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/shopping_cart_test.py::test_add_product', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/shopping_cart_test.py::test_remove_product', '/Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode/Tests/shopping_cart_test.py::test_update_quantity']
+============================= test session starts ==============================
+platform darwin -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Volumes/KENTAH/KCLCS/Year 3 - SMT/PythonCode
+configfile: pytest.ini
+plugins: cov-7.1.0, anyio-4.12.0, Faker-38.2.0
+collected 45 items
+
+Tests/delivery_service_test.py .F.F                                      [  8%]
+Tests/discount_service_test.py F..F............FFFF...                   [ 60%]
+Tests/models_test.py ....F                                               [ 71%]
+Tests/order_service_test.py ..........                                   [ 93%]
+Tests/shopping_cart_test.py ...                                          [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_customer_type ______________________________
+
+    def test_customer_type():
+        discount_merchandise_total = 1
+        customers = [models.CustomerType.REGULAR, models.CustomerType.VIP]
+        option = delivery_service.DeliveryOption.STANDARD
+    
+    
+        with pytest.raises(ValueError):
+            delivery_service.DeliveryService.calculate_delivery_fee(None, discount_merchandise_total, None, option)
+    
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/delivery_service_test.py:45: Failed
+__________________________ test_express_delivery_rate __________________________
+
+    def test_express_delivery_rate():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/delivery_service_test.py:75: Failed
+_______________________________ test_validation ________________________________
+
+    def test_validation():
+        invalid_customers = [None, "Steve", "Bob", 73]
+        items = []
+    
+    
+        for customer_type in invalid_customers:
+>               with pytest.raises(ValueError):
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+E               Failed: DID NOT RAISE ValueError
+
+Tests/discount_service_test.py:17: Failed
+__________________________ test_coupon_discount_error __________________________
+
+    def test_coupon_discount_error():
+        #Test for Errors
+        coupon_codes = [None, 23, "   ", "Random Code"]
+        original_subtotal = 0
+        product_total = 0
+    
+        for i in range(0, len(coupon_codes)):
+            coupon_code = coupon_codes[i]
+>           with pytest.raises(ValueError):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: DID NOT RAISE ValueError
+
+Tests/discount_service_test.py:51: Failed
+______________________ test_DISCOUNT10_customer_discount _______________________
+
+    def test_DISCOUNT10_customer_discount():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/discount_service_test.py:72: Failed
+__________________________ test_VIP_customer_discount __________________________
+
+    def test_VIP_customer_discount():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/discount_service_test.py:77: Failed
+________________________ test_VIP_producttotal_discount ________________________
+
+    def test_VIP_producttotal_discount():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/discount_service_test.py:83: Failed
+____________________________ test_discount_minimise ____________________________
+
+    def test_discount_minimise():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/discount_service_test.py:89: Failed
+_________________________ test_delivery_option_support _________________________
+
+    def test_delivery_option_support():
+        delivery1 = "Spaghetti-Noodles"
+    
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+Tests/models_test.py:69: Failed
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.2-final-0 _______________
+
+Name                                 Stmts   Miss Branch BrPart  Cover
+----------------------------------------------------------------------
+Tests/delivery_service_test.py          48     10     10      1    78%
+Tests/discount_service_test.py          61      0     10      2    97%
+Tests/models_test.py                    51      1      2      1    96%
+Tests/order_service_test.py             57      0      0      0   100%
+Tests/shopping_cart_test.py             43      0      2      0   100%
+conftest.py                             18      3      6      1    83%
+onlineshopping/__init__.py               0      0      0      0   100%
+onlineshopping/delivery_service.py      18      0     10      0   100%
+onlineshopping/discount_service.py      69      5     32      4    91%
+onlineshopping/models.py                59     19     22      7    58%
+onlineshopping/order_service.py         29      1     20      5    88%
+onlineshopping/shopping_cart.py         54     18     22      4    63%
+----------------------------------------------------------------------
+TOTAL                                  507     57    136     25    85%
+=========================== short test summary info ============================
+FAILED Tests/delivery_service_test.py::test_customer_type - Failed: DID NOT R...
+FAILED Tests/delivery_service_test.py::test_express_delivery_rate - Failed: D...
+FAILED Tests/discount_service_test.py::test_validation - Failed: DID NOT RAIS...
+FAILED Tests/discount_service_test.py::test_coupon_discount_error - Failed: D...
+FAILED Tests/discount_service_test.py::test_DISCOUNT10_customer_discount - Fa...
+FAILED Tests/discount_service_test.py::test_VIP_customer_discount - Failed: D...
+FAILED Tests/discount_service_test.py::test_VIP_producttotal_discount - Faile...
+FAILED Tests/discount_service_test.py::test_discount_minimise - Failed: DID N...
+FAILED Tests/models_test.py::test_delivery_option_support - Failed: DID NOT R...
+========================= 9 failed, 36 passed in 0.38s =========================
+Finished running tests!
